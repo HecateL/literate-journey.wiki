@@ -1,1 +1,2 @@
-Welcome to the literate-journey wiki!
+
+### 要始终把人民对美好生活的新期待作为发展的出发点和落脚点
